@@ -1,2 +1,9 @@
-# javascript-temperature-converter
-JavaScript Temperature Converter
+# JavaScript Temperature Converter
+
+A beginner JavaScript project that converts:
+
+- Celsius → Fahrenheit
+- Fahrenheit → Celsius
+
+## Bonus
+- Rounded output using Math.round()
